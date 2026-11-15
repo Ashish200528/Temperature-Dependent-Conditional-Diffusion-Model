@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+DDPM_Sweep_Source_Cache/
+DDPM_6Hz_Validation/
+DDPM_6Hz_SMOKE/
+Standalone_D_FINAL/
+Standalone_D_SMOKE/
+DDPM_6Hz_Validation_*.zip
+Standalone_D_*.zip
+!artifacts/Standalone_D_795c7694fe3e84c7_FROZEN_VALIDATION_INPUTS.zip
+*.tmp

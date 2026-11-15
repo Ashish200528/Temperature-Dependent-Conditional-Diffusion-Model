@@ -1,0 +1,56 @@
+{
+  "source_run": "795c7694fe3e84c7",
+  "training_seed": 42,
+  "shape": {
+    "entry": {
+      "label": "D_base_s42_e045_raw",
+      "seed": 42,
+      "stage": "BASE",
+      "epoch": 45,
+      "variant": "raw",
+      "path": "models/BASE_s42_e045_raw.pt",
+      "sha256": "270384136a8ff01a9c8d7ed1d9936e78dae722a4ca198d56e7e76dae776b80fb",
+      "parent_sha256": "from_scratch"
+    },
+    "selector": "shape_score",
+    "baseline_key": [
+      -0.44612068965517243,
+      -0.9375598051451597,
+      1.0903025485095221,
+      0.09129413600928599
+    ],
+    "winner_key": [
+      -0.6099137931034483,
+      -0.9525151216178167,
+      0.6372361268309246,
+      0.0756872790099227
+    ]
+  },
+  "minimum": {
+    "entry": {
+      "label": "D_base_s42_e025_ema",
+      "seed": 42,
+      "stage": "BASE",
+      "epoch": 25,
+      "variant": "ema",
+      "path": "models/BASE_s42_e025_ema.pt",
+      "sha256": "91082102a9edba97e9e9893fbba5a10397f3b881eb051be035b1d1216ec0a85d",
+      "parent_sha256": "from_scratch"
+    },
+    "selector": "minimum_shortfall",
+    "baseline_key": [
+      -0.0,
+      0.08764094890916757,
+      0.012235645751198862,
+      -0.5035758706467661
+    ],
+    "winner_key": [
+      -0.0,
+      0.08764094890916757,
+      0.012235645751198862,
+      -0.5035758706467661
+    ]
+  },
+  "checkpoint_selection_in_this_notebook": false,
+  "lorentzian_scope_chosen_before_new_predictions": "6 Hz only"
+}

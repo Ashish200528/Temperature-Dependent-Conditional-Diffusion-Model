@@ -1,0 +1,13 @@
+{
+  "unique_requests": 13414,
+  "unique_natural_cases": 12000,
+  "overlap_with_original_cases": 0,
+  "original_rows_checked": 500000,
+  "lorentzian_requests": 1414,
+  "lorentzian_width_eligible": 1330,
+  "lorentzian_width_unassessed": 84,
+  "all_requested_lorentzian_widths": [
+    6.0
+  ],
+  "bank_seeds_are_not_training_seeds": true
+}

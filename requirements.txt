@@ -1,0 +1,10 @@
+# Runtime and review packages. Exact environments are documented in README.md
+# and results/review_environment.json. Kaggle normally provides these already.
+numpy
+pandas
+scipy
+torch
+matplotlib
+openpyxl
+ipython
+nbformat

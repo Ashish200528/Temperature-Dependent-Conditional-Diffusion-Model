@@ -1,0 +1,60 @@
+{
+  "notebooks": {
+    "Temperature-Dependent-Conditional-Diffusion-Model.ipynb": {
+      "sha256": "a365b23e20e6ae423eaa3ec84c92bf3023e177535ff6d11812f148d0c622a6b7",
+      "code_cells": 8,
+      "schema_syntax_and_embedded_source_match": true,
+      "saved_execution_errors": 0
+    },
+    "notebook9da0460fe4.ipynb": {
+      "sha256": "7af1aacf963561f56b2482eac45878e5ed87e07208a8c8b297d42d0169e4130f",
+      "code_cells": 8,
+      "schema_syntax_and_embedded_source_match": true,
+      "saved_execution_errors": 0
+    }
+  },
+  "identical_shared_definitions": [
+    "ConditionalDenoiser",
+    "ConditionedBlock",
+    "air_np",
+    "ancestral_generate",
+    "batch_forward",
+    "bounded",
+    "condition_np",
+    "ddim_generate",
+    "decode_np",
+    "extra_peak_count",
+    "forward_np",
+    "fwhm",
+    "ideal_curve",
+    "minimum_values",
+    "neural_generate",
+    "pool_predictions",
+    "sampler_name",
+    "schedule",
+    "score_components_np",
+    "score_geometry",
+    "score_np",
+    "selected_indices",
+    "target_context_np",
+    "time_embedding"
+  ],
+  "frozen_input_sha256": "5ab1825c7a240c09b6ee2f8159f1882424e5d59743a31737fc578f36ba170919",
+  "primary_cases": 13414,
+  "family_counts": {
+    "Lorentzian": 1414,
+    "high_natural": 6000,
+    "ordinary": 6000
+  },
+  "recorded_results_and_bounds_verified": true,
+  "smoke": {
+    "training_seconds": 28.550118700004532,
+    "validation_seconds": 20.842590799999016,
+    "training_and_finetuning_smoke": true,
+    "full_size_frozen_model_inference": true,
+    "full_300_steps_and_20_candidates_tested": true,
+    "archive_resume_without_regeneration": true,
+    "archives_verified": true,
+    "smoke_is_not_a_new_accuracy_evaluation": true
+  }
+}
