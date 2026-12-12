@@ -10,8 +10,8 @@ parameters, `[d, t, a, w, l_eff]`, in millimetres.
 
 | Notebook | Purpose | Required input |
 | --- | --- | --- |
-| [Temperature-Dependent-Conditional-Diffusion-Model.ipynb](Temperature-Dependent-Conditional-Diffusion-Model.ipynb) | Generate the uniform physical dataset; train, fine-tune, select checkpoints and evaluate; export recovery bundles. | None for a fresh training run. |
-| [notebook9da0460fe4.ipynb](notebook9da0460fe4.ipynb) | Expanded evaluation of the existing frozen trained system across 13,414 spectrum–temperature conditions. | The supplied frozen validation inputs below, or the complete original training output. |
+| [01_Model_Training_and_Inference.ipynb](01_Model_Training_and_Inference.ipynb) | Generate the uniform physical dataset; train, fine-tune, select checkpoints and evaluate; export recovery bundles. | None for a fresh training run. |
+| [02_Expanded_Model_Validation.ipynb](02_Expanded_Model_Validation.ipynb) | Expanded evaluation of the existing frozen trained system across 13,414 spectrum–temperature conditions. | The supplied frozen validation inputs below, or the complete original training output. |
 
 Both notebooks retain their original executed code and saved outputs. Their
 SHA-256 checksums and the review scope are recorded in
@@ -25,7 +25,7 @@ SHA-256 checksums and the review scope are recorded in
    using GitHub's **Download raw file** button. It is approximately 34.7 MiB.
 2. Upload this ZIP as a Kaggle Dataset. Retain it as a ZIP, or extract it while
    preserving its internal directory structure.
-3. Import `notebook9da0460fe4.ipynb` into a Kaggle notebook, enable a GPU, and attach
+3. Import `02_Expanded_Model_Validation.ipynb` into a Kaggle notebook, enable a GPU, and attach
    that Dataset through **Add Input**. A separate training run is unnecessary.
 4. Run all cells in order. Source discovery recursively examines input and working
    directories, including ZIP members, and verifies the checkpoint and
@@ -50,7 +50,7 @@ replace the required models and exclusion keys.
 
 ### Train a new system from the beginning
 
-Import `Temperature-Dependent-Conditional-Diffusion-Model.ipynb`, enable a GPU,
+Import `01_Model_Training_and_Inference.ipynb`, enable a GPU,
 and run all cells. No input dataset or checkpoint is required. The default
 configuration generates 500,000 uniformly sampled geometry–temperature examples,
 uses 80% for training and 20% for held-out validation, and fits normalization on

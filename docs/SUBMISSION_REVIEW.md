@@ -12,8 +12,8 @@ conference acceptance.
 
 | File | SHA-256 | Executable cells |
 | --- | --- | ---: |
-| `Temperature-Dependent-Conditional-Diffusion-Model.ipynb` | `a365b23e20e6ae423eaa3ec84c92bf3023e177535ff6d11812f148d0c622a6b7` | 8 |
-| `notebook9da0460fe4.ipynb` | `7af1aacf963561f56b2482eac45878e5ed87e07208a8c8b297d42d0169e4130f` | 8 |
+| `01_Model_Training_and_Inference.ipynb` | `a365b23e20e6ae423eaa3ec84c92bf3023e177535ff6d11812f148d0c622a6b7` | 8 |
+| `02_Expanded_Model_Validation.ipynb` | `7af1aacf963561f56b2482eac45878e5ed87e07208a8c8b297d42d0169e4130f` | 8 |
 
 Both notebooks pass Jupyter notebook schema validation and Python syntax checks.
 Their visible scientific code agrees with the source embedded for provenance

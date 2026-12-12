@@ -21,8 +21,8 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-TRAINING = ROOT / 'Temperature-Dependent-Conditional-Diffusion-Model.ipynb'
-VALIDATION = ROOT / 'notebook9da0460fe4.ipynb'
+TRAINING = ROOT / '01_Model_Training_and_Inference.ipynb'
+VALIDATION = ROOT / '02_Expanded_Model_Validation.ipynb'
 INPUTS = ROOT / 'artifacts/Standalone_D_795c7694fe3e84c7_FROZEN_VALIDATION_INPUTS.zip'
 
 
